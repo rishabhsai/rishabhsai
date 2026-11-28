@@ -33,16 +33,16 @@ There are more than 35 others on [my projects page](https://rishabhsai.com/proje
 
 I fix bugs in the open source projects that AI runs on. I've had **45 pull requests merged** so far, in projects from:
 
-**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Gemini Cookbook) · **Meta** · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
+**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, Gemini Cookbook) · **Meta** · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
 
 A few I'm proud of:
 
 - [ogx#6704](https://github.com/ogx-ai/ogx/pull/6704) and [ogx#6716](https://github.com/ogx-ai/ogx/pull/6716): in OGX, the open source Llama Stack, one conversation's chat messages could be written into someone else's. The maintainer called it a real data-corruption fix, and I followed up by rebuilding how messages are stored so it can't happen again.
 - [kueue#15575](https://github.com/kubernetes-sigs/kueue/pull/15575): Kubernetes Kueue looked up failed machines by the wrong name, so it could miss jobs sitting on a dead one. The fix shipped in two releases.
 - [gateway#10674](https://github.com/envoyproxy/gateway/pull/10674): Envoy Gateway only tracked the first of a security policy's auth servers. When the others moved, Envoy kept sending traffic to their old addresses. The maintainers backported the fix into two releases.
+- [go-cloud#3866](https://github.com/google/go-cloud/pull/3866): Google's Go Cloud Development Kit has an in-memory database whose all-or-nothing writes weren't. If one write in a batch failed, the ones before it stayed saved.
 - [aibrix#2723](https://github.com/vllm-project/aibrix/pull/2723): AIBrix, part of the vLLM project, routes AI requests to the server that already has the right data cached. When one server cleared its cache, the router forgot that the others still had that data, so requests went to the wrong place.
 - [vllm#69285](https://github.com/vllm-project/vllm/pull/69285): vLLM is one of the most widely used engines for running AI models. When it was set up under a web address prefix, it reported itself as down while it was scaling, so load balancers could pull it offline. A maintainer approved and merged the fix in under a day.
-- [trainer#4489](https://github.com/kubeflow/trainer/pull/4489): in Kubeflow Trainer, one empty option could keep an AI hyperparameter search running forever. I found it, the maintainer asked me to fix it, and it merged the same day.
 - [mujoco#3573](https://github.com/google-deepmind/mujoco/pull/3573): my first one. Google DeepMind's MuJoCo physics engine used a different default than its own docs promised.
 
 [See all of them](https://github.com/pulls?q=is%3Apr+author%3Arishabhsai+is%3Amerged+-user%3Arishabhsai).
