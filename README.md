@@ -33,7 +33,7 @@ There are more than 35 others on [my projects page](https://rishabhsai.com/proje
 
 I fix bugs in the open source projects that AI runs on. I've had **50 pull requests merged** so far, in projects from:
 
-**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, Gemini Cookbook) · **Meta** · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
+**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, Gemini Cookbook) · **Meta** (Chef cookbooks, Reindeer) · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
 
 A few I'm proud of:
 
