@@ -33,7 +33,7 @@ There are more than 35 others on [my projects page](https://rishabhsai.com/proje
 
 I fix bugs in the open source projects that AI runs on. I've had **59 pull requests merged** so far, in projects from:
 
-**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, Gemini Cookbook) · **Meta** (dhcplb, Reindeer, Chef cookbooks) · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
+**Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, TextFSM, Gemini Cookbook) · **Meta** (dhcplb, Reindeer, Chef cookbooks) · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
 
 A few I'm proud of:
 
@@ -43,7 +43,7 @@ A few I'm proud of:
 - [go-cloud#3866](https://github.com/google/go-cloud/pull/3866): Google's Go Cloud Development Kit has an in-memory database whose all-or-nothing writes weren't. If one write in a batch failed, the ones before it stayed saved.
 - [aibrix#2723](https://github.com/vllm-project/aibrix/pull/2723): AIBrix, part of the vLLM project, routes AI requests to the server that already has the right data cached. When one server cleared its cache, the router forgot that the others still had that data, so requests went to the wrong place.
 - [vllm#69285](https://github.com/vllm-project/vllm/pull/69285): vLLM is one of the most widely used engines for running AI models. When it was set up under a web address prefix, it reported itself as down while it was scaling, so load balancers could pull it offline. A maintainer approved and merged the fix in under a day.
-- [mujoco#3573](https://github.com/google-deepmind/mujoco/pull/3573): my first one. Google DeepMind's MuJoCo physics engine used a different default than its own docs promised.
+- [llm-d#4932](https://github.com/llm-d/llm-d-router/pull/4932): llm-d routes AI requests across a Kubernetes cluster. DeepSeek and Granite models turn on reasoning with a different setting than other models, and the router didn't recognize it. It started those requests, cut them off, and sent them again, so the server did the work twice. I later moved the setting into one shared place so the two parts of the router that read it can't drift apart.
 
 [See all of them](https://github.com/pulls?q=is%3Apr+author%3Arishabhsai+is%3Amerged+-user%3Arishabhsai).
 
