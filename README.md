@@ -31,7 +31,7 @@ There are more than 35 others on [my projects page](https://rishabhsai.com/proje
 
 ## Open source
 
-I fix bugs in the open source projects that AI runs on. I've had **59 pull requests merged** so far, in projects from:
+I fix bugs in the open source projects that AI runs on. I've had **60 pull requests merged** so far, in projects from:
 
 **Google DeepMind** (MuJoCo, Optax) · **Kubeflow** · **Kubernetes** · **Hugging Face** · **Apple** · **MLX** · **Google** (ADK, Go Cloud, TextFSM, Gemini Cookbook) · **Meta** (dhcplb, Reindeer, Chef cookbooks) · **Envoy** · **Prometheus** · **vLLM** · **llm-d** · **Model Context Protocol** · and more
 
